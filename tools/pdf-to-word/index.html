@@ -154,32 +154,59 @@ footer a{color:#cfd6d1;text-decoration:none;font-size:14.5px}footer a:hover{colo
 .results a{display:flex;justify-content:space-between;gap:10px;background:#1A1A1A;color:#fff;text-decoration:none;padding:14px 18px;border-radius:12px;font-weight:600}
 .privacy-note{background:#f2fbf5;border:1px solid #d9f2e2;border-radius:12px;padding:14px 18px;margin-top:16px}
 </style>
+<style>
+/* cm-header-fix */
+header.cm-header{position:sticky;top:0;z-index:90;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid #e3ece5}
+.cm-nav{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;box-sizing:border-box}
+.cm-logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:0 0 auto;color:#1A1A1A}
+.cm-logo img{width:44px;height:44px;object-fit:contain;border-radius:10px;display:block}
+.cm-logo b{font-family:Poppins,Inter,sans-serif;font-size:21px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.cm-logo b span{color:#12805c}
+.cm-menu{display:flex;align-items:center;gap:4px;flex-wrap:nowrap;margin-left:auto}
+.cm-menu>a,.cm-drop-btn{font:600 14.5px Inter,system-ui,sans-serif;color:#1A1A1A;text-decoration:none;padding:10px 9px;border-radius:9px;white-space:nowrap;background:none;border:0;cursor:pointer}
+.cm-menu>a:hover,.cm-drop-btn:hover{color:#12805c;background:#eefaf2}
+.cm-drop-wrap{position:relative;flex:0 0 auto}
+.cm-drop-btn::after{content:" \25BE";font-size:11px}
+.cm-drop{position:absolute;top:calc(100% + 8px);left:0;min-width:272px;background:#fff;border:1px solid #e3ece5;border-radius:16px;box-shadow:0 22px 48px rgba(26,26,26,.16);padding:8px;display:none;flex-direction:column;z-index:95}
+.cm-drop-wrap:hover .cm-drop,.cm-drop-wrap:focus-within .cm-drop,.cm-drop-wrap.open .cm-drop{display:flex}
+.cm-drop a{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:10px;text-decoration:none;color:#1A1A1A;font:600 14.5px Inter,system-ui,sans-serif;white-space:nowrap}
+.cm-drop a:hover{background:#eefaf2;color:#12805c}
+.cm-ic{width:22px;height:22px;flex:0 0 22px;object-fit:contain}
+.cm-cta{flex:0 0 auto;margin-left:10px;background:#52DE87;color:#0b2413!important;font:700 14.5px Inter,system-ui,sans-serif;text-decoration:none;padding:11px 20px;border-radius:999px;white-space:nowrap;line-height:1.2;text-align:center}
+.cm-cta:hover{background:#6fe89c}
+.cm-burger{display:none;background:none;border:0;font-size:26px;cursor:pointer;min-width:46px;min-height:46px;color:#1A1A1A;margin-left:auto}
+.cm-service-logo{display:inline-flex;align-items:center;gap:12px;background:#fff;border:1px solid #e3ece5;border-radius:999px;padding:9px 18px 9px 12px;margin:0 0 18px;font:700 15px Poppins,Inter,sans-serif;color:#1A1A1A;box-shadow:0 8px 24px rgba(26,26,26,.08)}
+.cm-service-logo .cm-ic{width:30px;height:30px;flex-basis:30px}
+.cm-card-icons{display:flex;gap:10px;align-items:center;margin:0 0 12px}
+.cm-card-icons .cm-ic{width:30px;height:30px;flex-basis:30px}
+footer .cm-foot-logo{width:64px;height:64px;object-fit:contain;border-radius:14px;display:block;margin-bottom:12px}
+@media(max-width:1060px){
+ .cm-burger{display:block}
+ .cm-menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:10px 20px 18px;border-bottom:1px solid #e3ece5;box-shadow:0 24px 40px rgba(26,26,26,.12);max-height:calc(100vh - 70px);overflow:auto}
+ .cm-menu.open{display:flex}
+ .cm-menu>a,.cm-drop-btn{padding:14px 4px;border-bottom:1px solid #e3ece5;text-align:left;width:100%}
+ .cm-drop{position:static;box-shadow:none;border:0;border-radius:0;padding:2px 0 8px 14px;min-width:0}
+ .cm-drop-wrap:hover .cm-drop,.cm-drop-wrap:focus-within .cm-drop{display:none}
+ .cm-drop-wrap.open .cm-drop{display:flex}
+ .cm-drop a{white-space:normal;padding:11px 8px}
+ .cm-cta{margin:14px 0 2px;padding:14px 20px}
+}
+</style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M33SMX8Q" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<header>
-  <div class="wrap nav">
-    <a class="logo" href="/" aria-label="ClickMint home">Click<span>Mint</span></a>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
-    <nav id="menu" aria-label="Main navigation">
+<header class="cm-header">
+  <div class="cm-nav">
+    <a class="cm-logo" href="/" aria-label="ClickMint home"><img src="/images/clickmint-logo.jpg" alt="ClickMint logo" width="44" height="44"><b>Click<span>Mint</span></b></a>
+    <button class="cm-burger" id="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav class="cm-menu" id="menu" aria-label="Main navigation">
       <a href="/">Home</a>
-      <details class="svc-drop">
-        <summary>Services</summary>
-        <div class="drop">
-          <a href="/services/">All Services</a>
-          <a href="/services/meta-ads-management/">Meta Ads Management</a>
-          <a href="/services/google-ads-management/">Google Ads Management</a>
-          <a href="/services/tiktok-ads-management/">TikTok Ads Management</a>
-          <a href="/services/whatsapp-marketing/">WhatsApp Marketing</a>
-          <a href="/services/seo-services/">SEO Services</a>
-          <a href="/services/social-media-management/">Social Media Management</a>
-        </div>
-      </details>
-      <a href="/#tools">Free Tools</a>
+      <div class="cm-drop-wrap"><button class="cm-drop-btn" type="button" aria-haspopup="true" aria-expanded="false">Services</button><div class="cm-drop"><a href="/services/">All Services</a><a href="/services/meta-ads-management/"><svg class="cm-ic" viewBox="0 0 36 24" aria-hidden="true" focusable="false"><path d="M25.5 3.5c-3.9 0-6.4 3.2-9 7.2-1.5 2.3-3 4.6-4.7 6.3C10.3 18.5 8.7 20 6.9 20 4.2 20 2 17.6 2 14.6 2 10.4 5.4 5.5 9.6 5.5c2.9 0 4.9 1.9 6.9 4.8l4.6 6.7c1.6 2.3 3.2 3.5 5.1 3.5 2.5 0 4.8-2.2 4.8-5.4 0-4.1-2.9-8-5.5-11.6" fill="none" stroke="#0082FB" stroke-width="3.4" stroke-linecap="round"/></svg>Meta Ads Management</a><a href="/services/google-ads-management/"><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.3-2.2H12v4.3h6.5c-.1 1.1-.8 2.7-2.4 3.8l3.7 2.9c2.3-2.1 3.7-5.1 3.7-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.2 0-5.9-2.1-6.8-5L1.3 17.3C3.3 21.3 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.2 14.4c-.2-.7-.4-1.5-.4-2.4s.1-1.7.4-2.4L1.3 6.7C.5 8.3 0 10.1 0 12s.5 3.7 1.3 5.3l3.9-2.9z"/><path fill="#EA4335" d="M12 4.7c1.8 0 3 .8 3.7 1.4l3.3-3.2C17.9 1.1 15.2 0 12 0 7.3 0 3.3 2.7 1.3 6.7l3.9 2.9c.9-2.8 3.6-4.9 6.8-4.9z"/></svg>Google Ads Management</a><a href="/services/tiktok-ads-management/"><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#25F4EE" transform="translate(-.7,.7)" d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.2v3.1c-1.6 0-3.1-.5-4.4-1.4v6.3c0 3.5-2.5 5.8-5.8 5.8A5.7 5.7 0 0 1 5 15.3c0-3.3 2.7-5.9 6.1-5.7v3.2c-1.6-.3-3 .9-3 2.5 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.2z"/><path fill="#FE2C55" transform="translate(.7,-.5)" d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.2v3.1c-1.6 0-3.1-.5-4.4-1.4v6.3c0 3.5-2.5 5.8-5.8 5.8A5.7 5.7 0 0 1 5 15.3c0-3.3 2.7-5.9 6.1-5.7v3.2c-1.6-.3-3 .9-3 2.5 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.2z"/><path fill="#111" d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.2v3.1c-1.6 0-3.1-.5-4.4-1.4v6.3c0 3.5-2.5 5.8-5.8 5.8A5.7 5.7 0 0 1 5 15.3c0-3.3 2.7-5.9 6.1-5.7v3.2c-1.6-.3-3 .9-3 2.5 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.2z"/></svg>TikTok Ads Management</a><a href="/services/whatsapp-marketing/"><svg class="cm-ic" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="#25D366" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 61.1 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54.1-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>WhatsApp Marketing</a><a href="/services/seo-services/"><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#12805c" stroke-width="2.6"/><path d="M15.5 15.5 21 21" stroke="#12805c" stroke-width="2.6" stroke-linecap="round"/></svg>SEO Services</a><a href="/services/social-media-management/"><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="3" fill="#12805c"/><circle cx="18" cy="5" r="3" fill="#52DE87"/><circle cx="18" cy="19" r="3" fill="#1A1A1A"/><path d="M8.6 10.6 15.4 6.4M8.6 13.4l6.8 4.2" stroke="#12805c" stroke-width="2"/></svg>Social Media Management</a></div></div>
+      <div class="cm-drop-wrap"><button class="cm-drop-btn" type="button" aria-haspopup="true" aria-expanded="false">Free Tools</button><div class="cm-drop"><a href="/#tools">All Free Tools</a><a href="/tools/ads-budget-calculator/">Ads Budget Calculator</a><a href="/tools/roas-calculator/">ROAS Calculator</a><a href="/tools/net-profit-calculator/">Net Profit Calculator</a><a href="/tools/converters/">PDF & Image Converters</a><a href="/tools/social-media-competitor-analysis/">Social Media Competitor Analysis</a><a href="/tools/word-counter/">Word Counter</a></div></div>
       <a href="/#process">How it works</a>
       <a href="/#faq">FAQ</a>
       <a href="/#contact">Contact</a>
-      <a class="btn btn-mint" href="https://calendar.app.google/PrGbcfAw3G7MfyHn8" target="_blank" rel="noopener">Book a free ads review</a>
+      <a class="cm-cta" href="https://calendar.app.google/PrGbcfAw3G7MfyHn8" target="_blank" rel="noopener">Book a free ads review</a>
     </nav>
   </div>
 </header>
@@ -292,8 +319,7 @@ footer a{color:#cfd6d1;text-decoration:none;font-size:14.5px}footer a:hover{colo
 </div>
 <script>
 (function(){
-  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
-  if(burger&&menu){burger.addEventListener('click',function(){var open=menu.classList.toggle('open');burger.setAttribute('aria-expanded',open);burger.textContent=open?'\u2715':'\u2630';});}
+  
   var y=document.getElementById('year');if(y){y.textContent=new Date().getFullYear();}
   var banner=document.getElementById('cookieBanner');
   function stored(){try{return localStorage.getItem('clickmint_consent');}catch(e){return null;}}
@@ -334,7 +360,16 @@ wireDrop(async function(files){var f=files[0];$('results').innerHTML='';setStatu
    tc.items.forEach(function(it){var y=Math.round(it.transform[5]);if(!lines[y]){lines[y]=[];order.push(y)}lines[y].push(it.str)});
    order.sort(function(a,b){return b-a});var paras=order.map(function(y){return lines[y].join(' ')}).filter(function(t){return t.trim()});
    pages.push(paras.map(function(t){return '<p>'+t.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</p>'}).join(''))}
-  var htmlDoc='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>'+baseName(f.name)+'</title></head><body style="font-family:Calibri,Arial,sans-serif">'+pages.join('<br clear=all style="page-break-before:always">')+'</body></html>';
+  var htmlDoc='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>'+baseName(f.name)+'</title></head><body style="font-family:Calibri,Arial,sans-serif">'+pages.join('<br clear=all style="page-break-before:always">')+'
+<script>
+(function(){var b=document.getElementById('burger'),m=document.getElementById('menu');
+if(b&&m&&!b.dataset.cm){b.dataset.cm='1';b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'\u2715':'\u2630';});}
+document.querySelectorAll('.cm-drop-btn').forEach(function(btn){btn.addEventListener('click',function(e){var w=btn.parentElement,was=w.classList.contains('open');document.querySelectorAll('.cm-drop-wrap.open').forEach(function(x){x.classList.remove('open');x.querySelector('.cm-drop-btn').setAttribute('aria-expanded','false');});if(!was){w.classList.add('open');btn.setAttribute('aria-expanded','true');}});});
+document.addEventListener('click',function(e){if(!e.target.closest('.cm-drop-wrap')){document.querySelectorAll('.cm-drop-wrap.open').forEach(function(x){x.classList.remove('open');});}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.cm-drop-wrap.open').forEach(function(x){x.classList.remove('open');});if(m)m.classList.remove('open');}});
+})();
+</script>
+</body></html>';
   addDownload(new Blob(['\ufeff'+htmlDoc],{type:'application/msword'}),baseName(f.name)+'.doc','Word document ('+pdf.numPages+' pages)');
   setStatus('Done. Text extracted from '+pdf.numPages+' page(s). Layout is simplified, check tables and columns after opening.')}
  catch(e){setStatus('Could not read this PDF. It may be password protected or damaged.',true)}});
