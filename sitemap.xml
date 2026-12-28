@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://clickmint.me/</loc>
-  </url>
+<url><loc>https://clickmint.me/</loc></url>
+<url><loc>https://clickmint.me/tools/word-counter/</loc></url>
+<url><loc>https://clickmint.me/tools/keyword-density-checker/</loc></url>
+<url><loc>https://clickmint.me/tools/meta-description-generator/</loc></url>
+<url><loc>https://clickmint.me/tools/readability-checker/</loc></url>
+<url><loc>https://clickmint.me/tools/case-converter/</loc></url>
+<url><loc>https://clickmint.me/tools/password-generator/</loc></url>
+<url><loc>https://clickmint.me/tools/age-calculator/</loc></url>
+<url><loc>https://clickmint.me/tools/percentage-calculator/</loc></url>
+<url><loc>https://clickmint.me/tools/invisible-character/</loc></url>
+<url><loc>https://clickmint.me/tools/small-text-generator/</loc></url>
 </urlset>
-
-
-
-
-
-
