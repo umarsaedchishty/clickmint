@@ -1,33 +1,65 @@
 # ClickMint
 
-> ClickMint is a digital marketing agency by Umar Saeed Chishty offering Google, Meta and TikTok ads, SEO, social media and WhatsApp marketing for businesses in Pakistan, the US, UK, Canada, Australia and the Middle East. The site also provides free online marketing and text tools that run entirely in the browser — no signup, no uploads. Contact on WhatsApp: +92 349 7531446.
-
-## Free tools
-
-- [Word Counter](https://clickmint.me/tools/word-counter/): Count words, characters, sentences, paragraphs, lines and reading time live as you type, with a most-used-words density table.
-- [Keyword Density Checker](https://clickmint.me/tools/keyword-density-checker/): Check how often a keyword or phrase appears in content, its density percentage and first-mention position, with a naturalness verdict.
-- [Meta Description Generator](https://clickmint.me/tools/meta-description-generator/): Write meta descriptions with a character counter (150–160 guidance), live Google snippet preview and ready-made suggestions.
-- [Readability Checker](https://clickmint.me/tools/readability-checker/): Flesch Reading Ease score, Flesch-Kincaid grade level, average sentence length and difficult words for any text.
-- [Case Converter](https://clickmint.me/tools/case-converter/): Convert text to UPPERCASE, lowercase, Title Case, Sentence case, alternating or inverse case; copy or download.
-- [Password Generator](https://clickmint.me/tools/password-generator/): Generate strong random passwords with length and character options and an entropy-based strength meter, using crypto-grade randomness in the browser.
-- [Age Calculator](https://clickmint.me/tools/age-calculator/): Exact age in years, months and days from a date of birth, total days lived and next-birthday countdown.
-- [Percentage Calculator](https://clickmint.me/tools/percentage-calculator/): What is X% of Y, X is what percent of Y, and percentage increase/decrease.
-- [Invisible Character](https://clickmint.me/tools/invisible-character/): Copy blank unicode characters (U+3164, U+200B, U+2800 and more) for usernames, bios and messages, with a verification test area.
-- [Small Text Generator](https://clickmint.me/tools/small-text-generator/): Convert text to tiny superscript, small caps and subscript unicode styles for bios, captions and usernames.
-
-## Homepage tools
-
-- [ROAS Calculator](https://clickmint.me/#tool-roas): Return on ad spend from revenue and ad cost.
-- [Ad Budget Calculator](https://clickmint.me/#tool-budget): Budget needed for target clicks, conversions and revenue.
-- [Meta Ads Budget Calculator for Pakistan](https://clickmint.me/#tool-meta-pk): Estimated Meta ads reach and results for Pakistani businesses.
-- [SEO Audit](https://clickmint.me/#tool-seo): On-page SEO checker with score and fix list.
-- [Website Grader](https://clickmint.me/#tool-grader): A–F grade for a website's marketing basics.
-- [UTM Builder](https://clickmint.me/#tool-utm): Build campaign tracking URLs.
-- [WhatsApp Link Generator](https://clickmint.me/#tool-whatsapp): Create wa.me chat links with a pre-filled message.
-- [Google Review Link Generator](https://clickmint.me/#tool-reviews): Direct link for customers to leave a Google review.
-- [QR Code Generator](https://clickmint.me/#tool-qr): Generate and download QR codes as PNG.
+> ClickMint is a digital marketing agency by Muhammad Umar Saeed Chishty, based in Lahore, Pakistan, offering Meta, Google and TikTok ads management, WhatsApp marketing, SEO and social media management for small businesses in the US, UK, Canada, Australia and Pakistan. The site also provides free online marketing and text tools that run entirely in the browser — no signup, no uploads. Contact: WhatsApp +92 349 7531446, email clickmintbyumar@gmail.com. Book a free 15-minute ads review: https://calendar.app.google/PrGbcfAw3G7MfyHn8
 
 ## Services
 
-- [ClickMint services](https://clickmint.me/#services): Meta & Google Ads, WhatsApp Marketing, SEO and Social Media management.
-- [Contact](https://clickmint.me/#contact): Book a 15-minute call or message on WhatsApp (+92 349 7531446).
+- [All Services](https://clickmint.me/services/): Every ClickMint service for small businesses.
+- [Meta Ads Management](https://clickmint.me/services/meta-ads-management/): Meta (Facebook & Instagram) ads management for small businesses: campaign setup, creative testing, tracking and honest reporting. Book a free ads review.
+- [Google Ads Management](https://clickmint.me/services/google-ads-management/): Google Ads management for small businesses: Search, Performance Max and call campaigns with proper conversion tracking. Book a free 15-minute ads review.
+- [TikTok Ads Management](https://clickmint.me/services/tiktok-ads-management/): TikTok ads management for small businesses: Spark Ads, creative testing and tracking that connects views to sales. Book a free 15-minute ads review.
+- [WhatsApp Marketing](https://clickmint.me/services/whatsapp-marketing/): WhatsApp marketing for small businesses: click-to-WhatsApp ads, catalogue setup, quick replies and follow-up systems that turn chats into customers.
+- [SEO Services](https://clickmint.me/services/seo-services/): SEO services for small businesses: on-page SEO, Google Business Profile, technical fixes and content that ranks. Honest timelines, no fake guarantees.
+- [Social Media Management](https://clickmint.me/services/social-media-management/): Social media management for small businesses: content planning, posts and reels direction, captions and community replies that support your ads and sales.
+
+## Free tools
+
+- [Word Counter](https://clickmint.me/tools/word-counter/)
+- [Keyword Density Checker](https://clickmint.me/tools/keyword-density-checker/)
+- [Meta Description Generator](https://clickmint.me/tools/meta-description-generator/)
+- [Readability Checker](https://clickmint.me/tools/readability-checker/)
+- [Case Converter](https://clickmint.me/tools/case-converter/)
+- [Password Generator](https://clickmint.me/tools/password-generator/)
+- [Age Calculator](https://clickmint.me/tools/age-calculator/)
+- [Percentage Calculator](https://clickmint.me/tools/percentage-calculator/)
+- [Invisible Character](https://clickmint.me/tools/invisible-character/)
+- [Small Text Generator](https://clickmint.me/tools/small-text-generator/)
+- [Social Media Competitor Analysis](https://clickmint.me/tools/social-media-competitor-analysis/): Paste an Instagram, TikTok, YouTube or Facebook profile link for followers, engagement, top posts, posting pattern and competitor comparison.
+
+## Homepage tools
+
+- [ROAS Calculator](https://clickmint.me/#tool-roas)
+- [Ad Budget Calculator](https://clickmint.me/#tool-budget)
+- [Meta Ads Budget — Pakistan](https://clickmint.me/#tool-meta-pk)
+- [SEO Audit](https://clickmint.me/#tool-seo)
+- [Website Grader](https://clickmint.me/#tool-grader)
+- [UTM Builder](https://clickmint.me/#tool-utm)
+- [WhatsApp Link Generator](https://clickmint.me/#tool-whatsapp)
+- [Google Review Link Generator](https://clickmint.me/#tool-reviews)
+- [QR Code Generator](https://clickmint.me/#tool-qr)
+
+## Company
+
+- [Home](https://clickmint.me/): Meta & Google Ads Management for Small Businesses.
+- [Privacy Policy](https://clickmint.me/privacy-policy/): Cookies, analytics and data handling.
+- [Terms](https://clickmint.me/terms/): Terms for using the site and free tools.
+
+## Free Converter Tools (run in browser, no upload)
+- [PDF to Word Converter](https://clickmint.me/tools/pdf-to-word/)
+- [Word to PDF Converter](https://clickmint.me/tools/word-to-pdf/)
+- [JPG to WebP Converter](https://clickmint.me/tools/jpg-to-webp/)
+- [WebP to JPG Converter](https://clickmint.me/tools/webp-to-jpg/)
+- [PNG to JPG Converter](https://clickmint.me/tools/png-to-jpg/)
+- [JPG to PNG Converter](https://clickmint.me/tools/jpg-to-png/)
+- [Image Compressor](https://clickmint.me/tools/image-compressor/)
+- [Image Resizer](https://clickmint.me/tools/image-resizer/)
+- [PDF to JPG Converter](https://clickmint.me/tools/pdf-to-jpg/)
+- [JPG to PDF Converter](https://clickmint.me/tools/jpg-to-pdf/)
+- [Merge PDF](https://clickmint.me/tools/merge-pdf/)
+- [Split PDF](https://clickmint.me/tools/split-pdf/)
+- [All Converters](https://clickmint.me/tools/converters/)
+
+## Ads Tools
+- [Ads Budget Calculator](https://clickmint.me/tools/ads-budget-calculator/): Estimated daily budget for Meta, Google and TikTok ads separately, break-even CPA/ROAS, conversion scenarios.
+- [ROAS Calculator](https://clickmint.me/tools/roas-calculator/): Estimated ROAS, break-even ROAS, CPA and profit after ads with verdict.
+- [Net Profit Calculator](https://clickmint.me/tools/net-profit-calculator/): Estimated net profit per order, margin, daily/monthly profit and break-even CPA with COD RTO.

@@ -1,14 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://clickmint.me/</loc></url>
-<url><loc>https://clickmint.me/tools/word-counter/</loc></url>
-<url><loc>https://clickmint.me/tools/keyword-density-checker/</loc></url>
-<url><loc>https://clickmint.me/tools/meta-description-generator/</loc></url>
-<url><loc>https://clickmint.me/tools/readability-checker/</loc></url>
-<url><loc>https://clickmint.me/tools/case-converter/</loc></url>
-<url><loc>https://clickmint.me/tools/password-generator/</loc></url>
-<url><loc>https://clickmint.me/tools/age-calculator/</loc></url>
-<url><loc>https://clickmint.me/tools/percentage-calculator/</loc></url>
-<url><loc>https://clickmint.me/tools/invisible-character/</loc></url>
-<url><loc>https://clickmint.me/tools/small-text-generator/</loc></url>
+  <url><loc>https://clickmint.me/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://clickmint.me/services/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://clickmint.me/services/meta-ads-management/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://clickmint.me/services/google-ads-management/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://clickmint.me/services/tiktok-ads-management/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://clickmint.me/services/whatsapp-marketing/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://clickmint.me/services/seo-services/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://clickmint.me/services/social-media-management/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://clickmint.me/tools/word-counter/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/keyword-density-checker/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/meta-description-generator/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/readability-checker/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/case-converter/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/password-generator/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/age-calculator/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/percentage-calculator/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/invisible-character/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/small-text-generator/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/social-media-competitor-analysis/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/privacy-policy/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://clickmint.me/terms/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://clickmint.me/tools/converters/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/pdf-to-word/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/word-to-pdf/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/jpg-to-webp/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/webp-to-jpg/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/png-to-jpg/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/jpg-to-png/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/image-compressor/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/image-resizer/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/pdf-to-jpg/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/jpg-to-pdf/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/merge-pdf/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/split-pdf/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://clickmint.me/tools/ads-budget-calculator/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://clickmint.me/tools/roas-calculator/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://clickmint.me/tools/net-profit-calculator/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
