@@ -1,0 +1,33 @@
+# ClickMint
+
+> ClickMint is a digital marketing agency by Umar Saeed Chishty offering Google, Meta and TikTok ads, SEO, social media and WhatsApp marketing for businesses in Pakistan, the US, UK, Canada, Australia and the Middle East. The site also provides free online marketing and text tools that run entirely in the browser — no signup, no uploads. Contact on WhatsApp: +92 313 4665065.
+
+## Free tools
+
+- [Word Counter](https://clickmint.me/tools/word-counter/): Count words, characters, sentences, paragraphs, lines and reading time live as you type, with a most-used-words density table.
+- [Keyword Density Checker](https://clickmint.me/tools/keyword-density-checker/): Check how often a keyword or phrase appears in content, its density percentage and first-mention position, with a naturalness verdict.
+- [Meta Description Generator](https://clickmint.me/tools/meta-description-generator/): Write meta descriptions with a character counter (150–160 guidance), live Google snippet preview and ready-made suggestions.
+- [Readability Checker](https://clickmint.me/tools/readability-checker/): Flesch Reading Ease score, Flesch-Kincaid grade level, average sentence length and difficult words for any text.
+- [Case Converter](https://clickmint.me/tools/case-converter/): Convert text to UPPERCASE, lowercase, Title Case, Sentence case, alternating or inverse case; copy or download.
+- [Password Generator](https://clickmint.me/tools/password-generator/): Generate strong random passwords with length and character options and an entropy-based strength meter, using crypto-grade randomness in the browser.
+- [Age Calculator](https://clickmint.me/tools/age-calculator/): Exact age in years, months and days from a date of birth, total days lived and next-birthday countdown.
+- [Percentage Calculator](https://clickmint.me/tools/percentage-calculator/): What is X% of Y, X is what percent of Y, and percentage increase/decrease.
+- [Invisible Character](https://clickmint.me/tools/invisible-character/): Copy blank unicode characters (U+3164, U+200B, U+2800 and more) for usernames, bios and messages, with a verification test area.
+- [Small Text Generator](https://clickmint.me/tools/small-text-generator/): Convert text to tiny superscript, small caps and subscript unicode styles for bios, captions and usernames.
+
+## Homepage tools
+
+- [ROAS Calculator](https://clickmint.me/#tool-roas): Return on ad spend from revenue and ad cost.
+- [Ad Budget Calculator](https://clickmint.me/#tool-budget): Budget needed for target clicks, conversions and revenue.
+- [Meta Ads Budget Calculator for Pakistan](https://clickmint.me/#tool-meta-pk): Estimated Meta ads reach and results for Pakistani businesses.
+- [SEO Audit](https://clickmint.me/#tool-seo): On-page SEO checker with score and fix list.
+- [Website Grader](https://clickmint.me/#tool-grader): A–F grade for a website's marketing basics.
+- [UTM Builder](https://clickmint.me/#tool-utm): Build campaign tracking URLs.
+- [WhatsApp Link Generator](https://clickmint.me/#tool-whatsapp): Create wa.me chat links with a pre-filled message.
+- [Google Review Link Generator](https://clickmint.me/#tool-reviews): Direct link for customers to leave a Google review.
+- [QR Code Generator](https://clickmint.me/#tool-qr): Generate and download QR codes as PNG.
+
+## Services
+
+- [ClickMint services](https://clickmint.me/#services): Meta & Google Ads, WhatsApp Marketing, SEO and Social Media management.
+- [Contact](https://clickmint.me/#contact): Book a 15-minute call or message on WhatsApp (+92 313 4665065).
