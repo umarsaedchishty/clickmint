@@ -1,0 +1,8 @@
+Contact: mailto:clickmintbyumar@gmail.com
+Expires: 2027-12-31T00:00:00.000Z
+Canonical: https://clickmint.me/.well-known/security.txt
+Preferred-Languages: en, ur
+
+
+
+
