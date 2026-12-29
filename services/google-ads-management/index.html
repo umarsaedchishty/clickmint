@@ -149,9 +149,7 @@ footer a{color:#cfd6d1;text-decoration:none;font-size:14.5px}footer a:hover{colo
 header.cm-header{position:sticky;top:0;z-index:90;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid #e3ece5}
 .cm-nav{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;box-sizing:border-box}
 .cm-logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:0 0 auto;color:#1A1A1A}
-.cm-logo img{width:44px;height:44px;object-fit:contain;border-radius:10px;display:block}
-.cm-logo b{font-family:Poppins,Inter,sans-serif;font-size:21px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
-.cm-logo b span{color:#12805c}
+.cm-logo img{height:38px;width:auto;max-width:150px;object-fit:contain;display:block}
 .cm-menu{display:flex;align-items:center;gap:4px;flex-wrap:nowrap;margin-left:auto}
 .cm-menu>a,.cm-drop-btn{font:600 14.5px Inter,system-ui,sans-serif;color:#1A1A1A;text-decoration:none;padding:10px 9px;border-radius:9px;white-space:nowrap;background:none;border:0;cursor:pointer}
 .cm-menu>a:hover,.cm-drop-btn:hover{color:#12805c;background:#eefaf2}
@@ -169,7 +167,7 @@ header.cm-header{position:sticky;top:0;z-index:90;background:rgba(255,255,255,.9
 .cm-service-logo .cm-ic{width:30px;height:30px;flex-basis:30px}
 .cm-card-icons{display:flex;gap:10px;align-items:center;margin:0 0 12px}
 .cm-card-icons .cm-ic{width:30px;height:30px;flex-basis:30px}
-footer .cm-foot-logo{width:64px;height:64px;object-fit:contain;border-radius:14px;display:block;margin-bottom:12px}
+.cm-foot-logo{width:150px;height:auto;object-fit:contain;display:block;margin-bottom:12px}
 @media(max-width:1060px){
  .cm-burger{display:block}
  .cm-menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:10px 20px 18px;border-bottom:1px solid #e3ece5;box-shadow:0 24px 40px rgba(26,26,26,.12);max-height:calc(100vh - 70px);overflow:auto}
@@ -182,6 +180,24 @@ footer .cm-foot-logo{width:64px;height:64px;object-fit:contain;border-radius:14p
  .cm-cta{margin:14px 0 2px;padding:14px 20px}
 }
 </style>
+<style id="cm-clickable-cards">
+/* Whole-card clickable service/tool cards */
+a.svc,a.card{display:block;color:inherit;text-decoration:none;cursor:pointer}
+a.svc:hover,a.card:hover{border-color:var(--mint,#52DE87);box-shadow:0 18px 44px rgba(26,26,26,.14);transform:translateY(-4px)}
+a.svc:focus-visible,a.card:focus-visible,.linklist a:focus-visible,.related a:focus-visible{outline:3px solid var(--mint-dark,#12805c);outline-offset:3px}
+a.svc img,a.card>img{transition:transform .35s ease}
+a.svc:hover img,a.card:hover>img{transform:scale(1.04)}
+.svc .go,.card .go{display:inline-block;margin-top:16px;font-weight:700;color:var(--mint-dark,#12805c)}
+a.svc:hover .go,a.card:hover .go{text-decoration:underline}
+.svc-media{aspect-ratio:4/3;background:var(--soft,#eef7f1);display:flex;align-items:center;justify-content:center}
+.svc-media svg{width:88px;height:88px}
+a.card{overflow:hidden;transition:box-shadow .2s,transform .2s,border-color .2s}
+a.card>img{width:calc(100% + 44px);max-width:none;margin:-22px -22px 16px;aspect-ratio:16/10;object-fit:cover;display:block}
+a.card>.svc-media{margin:-22px -22px 16px;aspect-ratio:16/10}
+.linklist a,.related a{transition:transform .18s,box-shadow .18s,border-color .18s,color .18s}
+.linklist a:hover,.related a:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(26,26,26,.10)}
+@media (prefers-reduced-motion:reduce){a.svc,a.card,a.svc img,a.card>img,.linklist a,.related a{transition:none}a.svc:hover,a.card:hover,.linklist a:hover,.related a:hover{transform:none}a.svc:hover img,a.card:hover>img{transform:none}}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -190,7 +206,7 @@ footer .cm-foot-logo{width:64px;height:64px;object-fit:contain;border-radius:14p
 
 <header class="cm-header">
   <div class="cm-nav">
-    <a class="cm-logo" href="/" aria-label="ClickMint home"><img src="/images/clickmint-logo.jpg" alt="ClickMint logo" width="44" height="44"><b>Click<span>Mint</span></b></a>
+    <a class="cm-logo" href="/" aria-label="ClickMint home"><img src="/images/clickmint-logo-wide.jpg" alt="ClickMint" width="480" height="147"></a>
     <button class="cm-burger" id="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
     <nav class="cm-menu" id="menu" aria-label="Main navigation">
       <a href="/">Home</a>
@@ -266,8 +282,8 @@ footer .cm-foot-logo{width:64px;height:64px;object-fit:contain;border-radius:14p
     </div>
     <h3>Free tools that help</h3>
     <div class="linklist">
-        <a href="/#tool-roas">ROAS Calculator</a>
-        <a href="/#tool-budget">Ad Budget Calculator</a>
+        <a href="/tools/roas-calculator/">ROAS Calculator</a>
+        <a href="/tools/ads-budget-calculator/">Ad Budget Calculator</a>
         <a href="/tools/keyword-density-checker/">Keyword Density Checker</a>
         <a href="/#tool-utm">UTM Builder</a>
     </div>
@@ -309,8 +325,8 @@ footer .cm-foot-logo{width:64px;height:64px;object-fit:contain;border-radius:14p
       <div>
         <h4>Free Tools</h4>
         <ul>
-          <li><a href="/#tool-roas">ROAS Calculator</a></li>
-          <li><a href="/#tool-budget">Ad Budget Calculator</a></li>
+          <li><a href="/tools/roas-calculator/">ROAS Calculator</a></li>
+          <li><a href="/tools/ads-budget-calculator/">Ad Budget Calculator</a></li>
           <li><a href="/#tool-meta-pk">Meta Ads Budget — Pakistan</a></li>
           <li><a href="/#tool-seo">SEO Audit</a></li>
           <li><a href="/#tool-grader">Website Grader</a></li>

@@ -791,9 +791,7 @@ footer{background:var(--ink);color:#c8d2cb;padding:52px 0 110px}
 header.cm-header{position:sticky;top:0;z-index:90;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid #e3ece5}
 .cm-nav{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;box-sizing:border-box}
 .cm-logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:0 0 auto;color:#1A1A1A}
-.cm-logo img{width:44px;height:44px;object-fit:contain;border-radius:10px;display:block}
-.cm-logo b{font-family:Poppins,Inter,sans-serif;font-size:21px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
-.cm-logo b span{color:#12805c}
+.cm-logo img{height:38px;width:auto;max-width:150px;object-fit:contain;display:block}
 .cm-menu{display:flex;align-items:center;gap:4px;flex-wrap:nowrap;margin-left:auto}
 .cm-menu>a,.cm-drop-btn{font:600 14.5px Inter,system-ui,sans-serif;color:#1A1A1A;text-decoration:none;padding:10px 9px;border-radius:9px;white-space:nowrap;background:none;border:0;cursor:pointer}
 .cm-menu>a:hover,.cm-drop-btn:hover{color:#12805c;background:#eefaf2}
@@ -811,7 +809,7 @@ header.cm-header{position:sticky;top:0;z-index:90;background:rgba(255,255,255,.9
 .cm-service-logo .cm-ic{width:30px;height:30px;flex-basis:30px}
 .cm-card-icons{display:flex;gap:10px;align-items:center;margin:0 0 12px}
 .cm-card-icons .cm-ic{width:30px;height:30px;flex-basis:30px}
-footer .cm-foot-logo{width:64px;height:64px;object-fit:contain;border-radius:14px;display:block;margin-bottom:12px}
+.cm-foot-logo{width:150px;height:auto;object-fit:contain;display:block;margin-bottom:12px}
 @media(max-width:1060px){
  .cm-burger{display:block}
  .cm-menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:10px 20px 18px;border-bottom:1px solid #e3ece5;box-shadow:0 24px 40px rgba(26,26,26,.12);max-height:calc(100vh - 70px);overflow:auto}
@@ -824,6 +822,24 @@ footer .cm-foot-logo{width:64px;height:64px;object-fit:contain;border-radius:14p
  .cm-cta{margin:14px 0 2px;padding:14px 20px}
 }
 </style>
+<style id="cm-clickable-cards">
+/* Whole-card clickable service/tool cards */
+a.svc,a.card{display:block;color:inherit;text-decoration:none;cursor:pointer}
+a.svc:hover,a.card:hover{border-color:var(--mint,#52DE87);box-shadow:0 18px 44px rgba(26,26,26,.14);transform:translateY(-4px)}
+a.svc:focus-visible,a.card:focus-visible,.linklist a:focus-visible,.related a:focus-visible{outline:3px solid var(--mint-dark,#12805c);outline-offset:3px}
+a.svc img,a.card>img{transition:transform .35s ease}
+a.svc:hover img,a.card:hover>img{transform:scale(1.04)}
+.svc .go,.card .go{display:inline-block;margin-top:16px;font-weight:700;color:var(--mint-dark,#12805c)}
+a.svc:hover .go,a.card:hover .go{text-decoration:underline}
+.svc-media{aspect-ratio:4/3;background:var(--soft,#eef7f1);display:flex;align-items:center;justify-content:center}
+.svc-media svg{width:88px;height:88px}
+a.card{overflow:hidden;transition:box-shadow .2s,transform .2s,border-color .2s}
+a.card>img{width:calc(100% + 44px);max-width:none;margin:-22px -22px 16px;aspect-ratio:16/10;object-fit:cover;display:block}
+a.card>.svc-media{margin:-22px -22px 16px;aspect-ratio:16/10}
+.linklist a,.related a{transition:transform .18s,box-shadow .18s,border-color .18s,color .18s}
+.linklist a:hover,.related a:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(26,26,26,.10)}
+@media (prefers-reduced-motion:reduce){a.svc,a.card,a.svc img,a.card>img,.linklist a,.related a{transition:none}a.svc:hover,a.card:hover,.linklist a:hover,.related a:hover{transform:none}a.svc:hover img,a.card:hover>img{transform:none}}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -833,7 +849,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <header class="cm-header">
   <div class="cm-nav">
-    <a class="cm-logo" href="/" aria-label="ClickMint home"><img src="/images/clickmint-logo.jpg" alt="ClickMint logo" width="44" height="44"><b>Click<span>Mint</span></b></a>
+    <a class="cm-logo" href="/" aria-label="ClickMint home"><img src="/images/clickmint-logo-wide.jpg" alt="ClickMint" width="480" height="147"></a>
     <button class="cm-burger" id="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
     <nav class="cm-menu" id="menu" aria-label="Main navigation">
       <a href="/">Home</a>
@@ -864,7 +880,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="hero-note">Let's review your ads together, no pitch — just honest findings. Or try our <a href="#tools" style="color:var(--mint);font-weight:700">9 free marketing tools</a>.</p>
       </div>
       <div class="hero-card">
-        <img class="cm-foot-logo" src="/images/clickmint-logo.jpg" alt="ClickMint logo" width="64" height="64" loading="lazy">
+        <img class="cm-foot-logo" src="/images/clickmint-logo-wide.jpg" alt="ClickMint" width="480" height="147" loading="lazy">
         <h2 style="font-size:19px;margin-bottom:6px">What ClickMint runs for you</h2>
         <p>One person accountable for your ads, content and follow-up — no hand-offs, no jargon reports.</p>
         <div class="row"><b>Ads</b><span>Google · Meta · TikTok</span></div>
@@ -886,38 +902,60 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>Pick one service or hand over the full funnel — from the first click to the WhatsApp conversation that closes the sale.</p>
       </div>
       <div class="svc-grid">
-        <article class="svc">
+        <a class="svc" href="/services/meta-ads-management/" aria-label="Meta Ads Management — see full details">
           <img src="/images/meta-ads.webp" alt="Meta Ads management for Facebook and Instagram by ClickMint" width="800" height="500" loading="lazy" decoding="async">
           <div class="body">
-            <div class="cm-card-icons"><svg class="cm-ic" viewBox="0 0 36 24" aria-hidden="true" focusable="false"><path d="M25.5 3.5c-3.9 0-6.4 3.2-9 7.2-1.5 2.3-3 4.6-4.7 6.3C10.3 18.5 8.7 20 6.9 20 4.2 20 2 17.6 2 14.6 2 10.4 5.4 5.5 9.6 5.5c2.9 0 4.9 1.9 6.9 4.8l4.6 6.7c1.6 2.3 3.2 3.5 5.1 3.5 2.5 0 4.8-2.2 4.8-5.4 0-4.1-2.9-8-5.5-11.6" fill="none" stroke="#0082FB" stroke-width="3.4" stroke-linecap="round"/></svg><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.3-2.2H12v4.3h6.5c-.1 1.1-.8 2.7-2.4 3.8l3.7 2.9c2.3-2.1 3.7-5.1 3.7-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.2 0-5.9-2.1-6.8-5L1.3 17.3C3.3 21.3 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.2 14.4c-.2-.7-.4-1.5-.4-2.4s.1-1.7.4-2.4L1.3 6.7C.5 8.3 0 10.1 0 12s.5 3.7 1.3 5.3l3.9-2.9z"/><path fill="#EA4335" d="M12 4.7c1.8 0 3 .8 3.7 1.4l3.3-3.2C17.9 1.1 15.2 0 12 0 7.3 0 3.3 2.7 1.3 6.7l3.9 2.9c.9-2.8 3.6-4.9 6.8-4.9z"/></svg></div><h3>Meta &amp; Google Ads</h3>
-            <p>Ads that bring leads and sales, not just likes. Campaign structure, creative testing and conversion tracking set up before a rupee is spent.</p>
-            <ul><li>Facebook &amp; Instagram Ads</li><li>Google Search Ads</li><li>Retargeting</li><li>GA4 / GTM tracking</li></ul>
+            <div class="cm-card-icons"><svg class="cm-ic" viewBox="0 0 36 24" aria-hidden="true" focusable="false"><path d="M25.5 3.5c-3.9 0-6.4 3.2-9 7.2-1.5 2.3-3 4.6-4.7 6.3C10.3 18.5 8.7 20 6.9 20 4.2 20 2 17.6 2 14.6 2 10.4 5.4 5.5 9.6 5.5c2.9 0 4.9 1.9 6.9 4.8l4.6 6.7c1.6 2.3 3.2 3.5 5.1 3.5 2.5 0 4.8-2.2 4.8-5.4 0-4.1-2.9-8-5.5-11.6" fill="none" stroke="#0082FB" stroke-width="3.4" stroke-linecap="round"/></svg></div><h3>Meta Ads Management</h3>
+            <p>Facebook and Instagram ads that bring leads and sales, not just likes. Campaign structure, creative testing and conversion tracking set up before a rupee is spent.</p>
+            <ul><li>Facebook &amp; Instagram Ads</li><li>Creative testing</li><li>Retargeting</li><li>Pixel / CAPI tracking</li></ul>
+            <span class="go">See Meta Ads Management →</span>
           </div>
-        </article>
-        <article class="svc">
+        </a>
+        <a class="svc" href="/services/google-ads-management/" aria-label="Google Ads Management — see full details">
+          <img src="/images/google-ads.webp" alt="Google Ads management by ClickMint" width="800" height="500" loading="lazy" decoding="async">
+          <div class="body">
+            <div class="cm-card-icons"><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.3-2.2H12v4.3h6.5c-.1 1.1-.8 2.7-2.4 3.8l3.7 2.9c2.3-2.1 3.7-5.1 3.7-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.2 0-5.9-2.1-6.8-5L1.3 17.3C3.3 21.3 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.2 14.4c-.2-.7-.4-1.5-.4-2.4s.1-1.7.4-2.4L1.3 6.7C.5 8.3 0 10.1 0 12s.5 3.7 1.3 5.3l3.9-2.9z"/><path fill="#EA4335" d="M12 4.7c1.8 0 3 .8 3.7 1.4l3.3-3.2C17.9 1.1 15.2 0 12 0 7.3 0 3.3 2.7 1.3 6.7l3.9 2.9c.9-2.8 3.6-4.9 6.8-4.9z"/></svg></div><h3>Google Ads Management</h3>
+            <p>Google Search ads for people already looking to buy. Keyword strategy, ad copy and conversion tracking judged by calls, bookings and sales.</p>
+            <ul><li>Google Search Ads</li><li>Performance Max</li><li>Call campaigns</li><li>GA4 / GTM tracking</li></ul>
+            <span class="go">See Google Ads Management →</span>
+          </div>
+        </a>
+        <a class="svc" href="/services/tiktok-ads-management/" aria-label="TikTok Ads Management — see full details">
+          <img src="/images/tiktok-ads.webp" alt="TikTok Ads management by ClickMint" width="800" height="500" loading="lazy" decoding="async">
+          <div class="body">
+            <div class="cm-card-icons"><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#25F4EE" transform="translate(-.7,.7)" d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.2v3.1c-1.6 0-3.1-.5-4.4-1.4v6.3c0 3.5-2.5 5.8-5.8 5.8A5.7 5.7 0 0 1 5 15.3c0-3.3 2.7-5.9 6.1-5.7v3.2c-1.6-.3-3 .9-3 2.5 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.2z"/><path fill="#FE2C55" transform="translate(.7,-.5)" d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.2v3.1c-1.6 0-3.1-.5-4.4-1.4v6.3c0 3.5-2.5 5.8-5.8 5.8A5.7 5.7 0 0 1 5 15.3c0-3.3 2.7-5.9 6.1-5.7v3.2c-1.6-.3-3 .9-3 2.5 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.2z"/><path fill="#111" d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.2v3.1c-1.6 0-3.1-.5-4.4-1.4v6.3c0 3.5-2.5 5.8-5.8 5.8A5.7 5.7 0 0 1 5 15.3c0-3.3 2.7-5.9 6.1-5.7v3.2c-1.6-.3-3 .9-3 2.5 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.2z"/></svg></div><h3>TikTok Ads Management</h3>
+            <p>TikTok ads built around short video that stops the scroll — Spark Ads, creative testing and tracking that connects views to sales.</p>
+            <ul><li>Spark Ads</li><li>Short-video creative</li><li>Creative testing</li><li>Conversion tracking</li></ul>
+            <span class="go">See TikTok Ads Management →</span>
+          </div>
+        </a>
+        <a class="svc" href="/services/whatsapp-marketing/" aria-label="WhatsApp Marketing — see full details">
           <img src="/images/whatsapp-marketing.webp" alt="WhatsApp marketing and click-to-chat services by ClickMint" width="800" height="500" loading="lazy" decoding="async">
           <div class="body">
             <div class="cm-card-icons"><svg class="cm-ic" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="#25D366" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 61.1 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54.1-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></div><h3>WhatsApp Marketing</h3>
             <p>Most sales in Pakistan close on WhatsApp. We build the flow that gets people there — and makes sure no message goes unanswered.</p>
             <ul><li>Click-to-WhatsApp ads</li><li>Keyword automation</li><li>Lead follow-up</li><li>Broadcast campaigns</li></ul>
+            <span class="go">See WhatsApp Marketing →</span>
           </div>
-        </article>
-        <article class="svc">
-          <img src="/images/google-ads.webp" alt="Google Ads and Google Business Profile services by ClickMint" width="800" height="500" loading="lazy" decoding="async">
+        </a>
+        <a class="svc" href="/services/seo-services/" aria-label="SEO Services — see full details">
+          <div class="svc-media" role="img" aria-label="SEO services by ClickMint"><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#12805c" stroke-width="2.6"/><path d="M15.5 15.5 21 21" stroke="#12805c" stroke-width="2.6" stroke-linecap="round"/></svg></div>
           <div class="body">
-            <div class="cm-card-icons"><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.3-2.2H12v4.3h6.5c-.1 1.1-.8 2.7-2.4 3.8l3.7 2.9c2.3-2.1 3.7-5.1 3.7-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.2 0-5.9-2.1-6.8-5L1.3 17.3C3.3 21.3 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.2 14.4c-.2-.7-.4-1.5-.4-2.4s.1-1.7.4-2.4L1.3 6.7C.5 8.3 0 10.1 0 12s.5 3.7 1.3 5.3l3.9-2.9z"/><path fill="#EA4335" d="M12 4.7c1.8 0 3 .8 3.7 1.4l3.3-3.2C17.9 1.1 15.2 0 12 0 7.3 0 3.3 2.7 1.3 6.7l3.9 2.9c.9-2.8 3.6-4.9 6.8-4.9z"/></svg><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#12805c" stroke-width="2.6"/><path d="M15.5 15.5 21 21" stroke="#12805c" stroke-width="2.6" stroke-linecap="round"/></svg></div><h3>SEO &amp; Google Presence</h3>
+            <h3>SEO Services</h3>
             <p>Show up when customers search for what you sell — on Google Search, Maps and your Business Profile, where buying intent is highest.</p>
             <ul><li>Local SEO</li><li>Google Business Profile</li><li>Keyword strategy</li><li>Review growth</li></ul>
+            <span class="go">See SEO Services →</span>
           </div>
-        </article>
-        <article class="svc">
-          <img src="/images/tiktok-ads.webp" alt="TikTok Ads and social media management by ClickMint" width="800" height="500" loading="lazy" decoding="async">
+        </a>
+        <a class="svc" href="/services/social-media-management/" aria-label="Social Media Management — see full details">
+          <div class="svc-media" role="img" aria-label="Social media management by ClickMint"><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="3" fill="#12805c"/><circle cx="18" cy="5" r="3" fill="#52DE87"/><circle cx="18" cy="19" r="3" fill="#1A1A1A"/><path d="M8.6 10.6 15.4 6.4M8.6 13.4l6.8 4.2" stroke="#12805c" stroke-width="2"/></svg></div>
           <div class="body">
-            <div class="cm-card-icons"><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#25F4EE" transform="translate(-.7,.7)" d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.2v3.1c-1.6 0-3.1-.5-4.4-1.4v6.3c0 3.5-2.5 5.8-5.8 5.8A5.7 5.7 0 0 1 5 15.3c0-3.3 2.7-5.9 6.1-5.7v3.2c-1.6-.3-3 .9-3 2.5 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.2z"/><path fill="#FE2C55" transform="translate(.7,-.5)" d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.2v3.1c-1.6 0-3.1-.5-4.4-1.4v6.3c0 3.5-2.5 5.8-5.8 5.8A5.7 5.7 0 0 1 5 15.3c0-3.3 2.7-5.9 6.1-5.7v3.2c-1.6-.3-3 .9-3 2.5 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.2z"/><path fill="#111" d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.2v3.1c-1.6 0-3.1-.5-4.4-1.4v6.3c0 3.5-2.5 5.8-5.8 5.8A5.7 5.7 0 0 1 5 15.3c0-3.3 2.7-5.9 6.1-5.7v3.2c-1.6-.3-3 .9-3 2.5 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.2z"/></svg><svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="3" fill="#12805c"/><circle cx="18" cy="5" r="3" fill="#52DE87"/><circle cx="18" cy="19" r="3" fill="#1A1A1A"/><path d="M8.6 10.6 15.4 6.4M8.6 13.4l6.8 4.2" stroke="#12805c" stroke-width="2"/></svg></div><h3>Social Media &amp; Content</h3>
+            <h3>Social Media Management</h3>
             <p>Reels, posts and community management that build trust before the ad ever runs — content people actually stop and watch.</p>
-            <ul><li>Reels &amp; short video</li><li>Content calendar</li><li>Community management</li><li>TikTok &amp; Instagram</li></ul>
+            <ul><li>Reels &amp; short video</li><li>Content calendar</li><li>Community management</li><li>Instagram &amp; TikTok</li></ul>
+            <span class="go">See Social Media Management →</span>
           </div>
-        </article>
+        </a>
         <article class="svc svc-wide">
           <div class="body">
             <h3>Not sure where your money is leaking?</h3>
@@ -1425,7 +1463,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="wrap">
     <div class="foot">
       <div>
-        <img class="cm-foot-logo" src="/images/clickmint-logo.jpg" alt="ClickMint logo" width="64" height="64" loading="lazy">
+        <img class="cm-foot-logo" src="/images/clickmint-logo-wide.jpg" alt="ClickMint" width="480" height="147" loading="lazy">
         <p>SEO, social media, WhatsApp marketing and paid ads. More leads. More sales. No pitch, just honest findings.</p>
       </div>
       <div>
